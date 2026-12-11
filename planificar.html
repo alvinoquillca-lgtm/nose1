@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planificar · Ciudad en Movimiento</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header><p class="marca">Ciudad en Movimiento</p><h1>Planificar mi viaje</h1></header>
+<main id="contenido">
+<p class="estado">Paso 2 de 3: elige tu ruta</p>
+<p><strong>Vas al:</strong> Hospital, 9:00 a. m.</p>
+<details><summary>❓ Ayuda</summary><p>Elige una opción y toca Continuar. Podrás revisar todo antes de confirmar.</p></details>
+<form action="#confirmado"><fieldset><legend>Opciones de ruta</legend>
+<label class="opcion"><input type="radio" name="ruta" required> <span><strong>Bus directo</strong><br>S/ 2.50, camina 3 min. Calle bien iluminada.</span></label>
+<label class="opcion"><input type="radio" name="ruta"> <span><strong>Bicicleta pública</strong><br>S/ 1.50, esfuerzo medio. Ciclovía segura de día.</span></label></fieldset>
+<details><summary>🎤 Preguntar al asistente</summary><p role="status">Prototipo: «Quiero ir al hospital a las 9». Te muestro lo que entendí para que lo corrijas.</p></details>
+<a class="primario boton" href="#confirmado">Continuar</a><button type="reset">Cancelar</button></form>
+<p id="confirmado" class="confirmado" role="status">✔ Ruta elegida. Aún no se ha cobrado nada: confirma en el paso 3. <a href="#contenido">Volver</a></p>
+</main>
+<nav aria-label="Pantallas"><a href="index.html">Ir ahora</a><a href="accesible.html">Ruta accesible</a><a href="planificar.html" aria-current="page">Planificar</a></nav>
+</body>
+</html>
